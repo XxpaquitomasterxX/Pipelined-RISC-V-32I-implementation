@@ -32,6 +32,8 @@ module alu_decoder_tb #(parameter bit STANDALONE = 1);
     t("OR",   rv_or  (1,2,3), 4'b1000, 0); t("AND",  rv_and (1,2,3), 4'b1001, 0);
     // I-type, src_b = 1
     t("ADDI",  rv_addi (1,2,7),  4'b0000, 1); t("ADDI -1024 (no SUBI)", rv_addi(1,2,-1024), 4'b0000, 1);
+    // imm[11:5] = 0100000 (same bits as funct7 of SUB/SRA): ADDI must still add
+    t("ADDI +1024 (imm[11:5] = 0100000, no SUBI)", rv_addi(1,2,1024), 4'b0000, 1);
     t("SLTI",  rv_slti (1,2,7),  4'b0011, 1); t("SLTIU", rv_sltiu(1,2,7), 4'b0100, 1);
     t("XORI",  rv_xori (1,2,7),  4'b0101, 1); t("ORI",   rv_ori  (1,2,7), 4'b1000, 1);
     t("ANDI",  rv_andi (1,2,7),  4'b1001, 1);
