@@ -6,6 +6,8 @@
 - Sebastián Meneses
 - María Paula Ramírez
 
+**Video de explicación del proyecto (en español):** https://youtu.be/xxa22dKdIYg
+
 This repository contains a SystemVerilog implementation of a **RISC-V RV32I processor with a five-stage pipelined microarchitecture** (IF, ID, EXE, MEM and WB). The project assignment requires three units, and the processor includes all of them:
 
 - a **hazard detection unit**;
@@ -161,3 +163,4 @@ A separate verification report documents every testbench. For each one it shows 
 - Testbenches are named `<module>_tb` instead of the specification's `tb_<module>`.
 - Specification Section 12.9 says the loop branch has an extra penalty "the very first time". With the 1-bit predictor, the first execution also mispredicts exactly twice, which is what scenario BP-03 in Table 12.10 states. The testbench follows Table 12.10.
 - Implementation details are in the architecture specification in [`Documentación/`](Documentación/).
+
