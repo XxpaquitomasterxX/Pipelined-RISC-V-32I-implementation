@@ -6,7 +6,7 @@
 - Sebastián Meneses
 - María Paula Ramírez
 
-**Video de explicación del proyecto (en español):** https://youtu.be/xxa22dKdIYg
+**Project explanation video (in Spanish):** https://youtu.be/PDeITQO9I-A?si=AtBDeyOMW2Of_BLY
 
 This repository contains a SystemVerilog implementation of a **RISC-V RV32I processor with a five-stage pipelined microarchitecture** (IF, ID, EXE, MEM and WB). The project assignment requires three units, and the processor includes all of them:
 
