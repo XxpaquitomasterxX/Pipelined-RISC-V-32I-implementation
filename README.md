@@ -27,11 +27,13 @@ The design follows Chapter 4 of Patterson and Hennessy, *Computer Organization a
 
 | Path | Contents |
 |---|---|
-| [`riscv_pipeline_sv/`](riscv_pipeline_sv/) | Processor source code: RTL, testbenches and simulation scripts. It has its own [README](riscv_pipeline_sv/README.md) with technical details. |
+| [`riscv_pipeline_sv/`](riscv_pipeline_sv/) | Processor source code: RTL, testbenches and simulation scripts. |
 | `riscv_pipeline_sv/src/` | `riscv_pkg.sv` (shared constants) and the 31 design modules. |
 | `riscv_pipeline_sv/tb/` | `tb_pkg.sv` (checker functions and RV32I instruction encoders), one `<module>_tb.sv` testbench per module, and `all_modules_tb.sv` (full regression). |
 | `riscv_pipeline_sv/scripts/` | `files.f` (compile order) and run scripts for Icarus Verilog, Vivado xsim and Synopsys VCS. |
-| [`RISCV_RV32I_Pipeline_Architecture_Specification_v1.011(1).docx`](<RISCV_RV32I_Pipeline_Architecture_Specification_v1.011(1).docx>) | Architecture specification of the pipelined processor (the architecture document of the design framework). |
+| [`Documentación/Archivo de documentación y especificaciones del Proyecto 3.docx`](<Documentación/Archivo de documentación y especificaciones del Proyecto 3.docx>) | Architecture specification of the pipelined processor (the architecture document of the design framework). |
+| [`Documentación/Informe de Verificación (bancos de prueba)-Proyecto3.pdf`](<Documentación/Informe de Verificación (bancos de prueba)-Proyecto3.pdf>) | Verification report: every testbench with its waveforms and checks. |
+| `riscv_pipeline_sv/scripts_simulacion/` | Python/shell scripts that regenerate the verification report and run the mutation tests. |
 | [`Diagramas/`](Diagramas/) | Diagrams of the datapath, the pipeline registers, and the control path with its modules. |
 | [`Proyectos_Proyecto_Corto_03.pdf`](Proyectos_Proyecto_Corto_03.pdf) | Project assignment. |
 
@@ -158,4 +160,4 @@ A separate verification report documents every testbench. For each one it shows 
 
 - Testbenches are named `<module>_tb` instead of the specification's `tb_<module>`.
 - Specification Section 12.9 says the loop branch has an extra penalty "the very first time". With the 1-bit predictor, the first execution also mispredicts exactly twice, which is what scenario BP-03 in Table 12.10 states. The testbench follows Table 12.10.
-- Implementation details are in [`riscv_pipeline_sv/README.md`](riscv_pipeline_sv/README.md).
+- Implementation details are in the architecture specification in [`Documentación/`](Documentación/).
